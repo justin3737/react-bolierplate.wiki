@@ -25,7 +25,7 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(<App />);
 ``` 
 
-### Step 3: Code Split
+### Step 3: Code Splitting
 
 明確第三方庫 chunk
 將你的代碼拆分成公共代碼和應用代碼。
@@ -52,6 +52,7 @@ plugins: [
 <script src="vendor.js" charset="utf-8"></script>
 <script src="app.js" charset="utf-8"></script>
 ```
+- https://pjchender.dev/webpack/note-webpack/#%E4%BB%A3%E7%A2%BC%E5%88%86%E9%9B%A2code-splitting
 - [明確第三方庫chunk](https://www.webpackjs.com/plugins/commons-chunk-plugin/#%E6%98%8E%E7%A1%AE%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93-chunk)
 - https://medium.com/frochu/%E6%B7%BA%E8%AB%87%E5%A4%A7%E5%9E%8B-react-%E5%B0%88%E6%A1%88%E7%9A%84-code-splitting-8a258a13ac67
 - https://papan01.com/archives/2019-12-20-code-splitting
