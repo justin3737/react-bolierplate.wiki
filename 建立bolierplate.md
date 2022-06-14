@@ -26,5 +26,37 @@ root.render(<App />);
 ``` 
 
 ### Step 3: Code Split
+
+明確第三方庫 chunk
+將你的代碼拆分成公共代碼和應用代碼。
+
+```javascript
+entry: {
+  vendor: ["jquery", "other-lib"],
+  app: "./entry"
+},
+plugins: [
+  new webpack.optimize.CommonsChunkPlugin({
+    name: "vendor",
+    // filename: "vendor.js"
+    // (給 chunk 一個不同的名字)
+
+    minChunks: Infinity,
+    // (隨著 entry chunk 越來越多，
+    // 這個配置保證沒其它的模塊會打包進 vendor chunk)
+  })
+]
+```
+
+```javascript
+<script src="vendor.js" charset="utf-8"></script>
+<script src="app.js" charset="utf-8"></script>
+```
+- [明確第三方庫chunk](https://www.webpackjs.com/plugins/commons-chunk-plugin/#%E6%98%8E%E7%A1%AE%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93-chunk)
 - https://medium.com/frochu/%E6%B7%BA%E8%AB%87%E5%A4%A7%E5%9E%8B-react-%E5%B0%88%E6%A1%88%E7%9A%84-code-splitting-8a258a13ac67
 - https://papan01.com/archives/2019-12-20-code-splitting
+
+
+### Others: Webpack - 省略 LICENSE.txt 文件的創建
+https://stackoverflow.com/questions/64818489/webpack-omit-creation-of-license-txt-files
+
