@@ -31,6 +31,9 @@ root.render(<App />);
 - [Code Splitting:使用Webpack與React](https://papan01.com/archives/2019-12-20-code-splitting)
 
 
+### Step 4: [加入 ESlint: Airbnb](https://blog.epoch.tw/2021/12/18/%E5%9C%A8-JavaScript-%E5%B0%88%E6%A1%88%E4%BD%BF%E7%94%A8-ESLint-%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7%E4%B8%A6%E5%A5%97%E7%94%A8-Airbnb-%E7%A8%8B%E5%BC%8F%E7%A2%BC%E9%A2%A8%E6%A0%BC/)
+
+
 ### Others: 
 #### Webpack - 省略 LICENSE.txt 文件的創建
 https://stackoverflow.com/questions/64818489/webpack-omit-creation-of-license-txt-files
